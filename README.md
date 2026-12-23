@@ -1,2 +1,2 @@
-# rokuyama
-A monokai-inspired theme for NeoVim.
+# Rokuyama
+![Banner](banner.png)
