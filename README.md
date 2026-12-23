@@ -26,6 +26,6 @@ mkdir -p ~/.config/nvim
 
 Then set the colorscheme in your `init.lua`:
 ```bash
-echo "colorscheme = "rokuyama"
+echo 'colorscheme = "rokuyama"' | tee ~/.config/nvim/init.lua
 ```
 
