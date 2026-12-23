@@ -80,3 +80,28 @@ Restart NeoVim.
 ### Go:
 ![Go](showcase/go.png)
 
+### JavaScript:
+![JavaScript](showcase/javascript.png)
+
+### TypeScript:
+![TypeScript](showcase/typescript.png)
+
+### Java:
+![Java](showcase/java.png)
+
+### Ruby:
+![Ruby](showcase/ruby.png)
+
+### Shell Script:
+![SH](showcase/shellscript.png)
+
+### Zig:
+![Zig](showcase/zig.png)
+
+### Assembly (NASM):
+![NASM](showcase/nasm.png)
+
+### Markdown:
+![MD](showcase/markdown.png)
+
+
