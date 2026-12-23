@@ -57,3 +57,24 @@ return {
 ```
 
 Restart NeoVim.
+
+# Showcase:
+
+### C++:
+![C++](showcase/cpp.png)
+
+### C:
+![C](showcase/c.png)
+
+### Rust:
+![Rust](showcase/rust.png)
+
+### Lua:
+![Lua](showcase/lua.png)
+
+### Python:
+![Python](showcase/python.png)
+
+### Go:
+![Go](showcase/go.png)
+
