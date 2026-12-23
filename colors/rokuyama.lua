@@ -1,6 +1,6 @@
 
 -- Rokuyama
--- A rainbow-inspired dark colorscheme for Neovim
+-- A monokai-inspired dark colorscheme for Neovim
 
 vim.cmd("highlight clear")
 
