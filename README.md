@@ -34,3 +34,26 @@ Or the older syntax:
 echo 'vim.cmd("colorscheme rokuyama")' >> ~/.config/nvim/init.lua
 ```
 
+## LazyVim:
+
+Create a plugin specification (if it doesn't exist):
+```bash
+mkdir -p ~/.config/nvim/lua/plugins
+```
+
+Create rokuyama.lua there with the following contents:
+```lua
+return {
+    {
+        "matrixism954/rokuyama",
+        lazy = false,
+        priority = 1000,
+        config = function()
+            vim.cmd.colorscheme("rokuyama")
+            -- vim.cmd("colorscheme rokuyama")
+        end,
+    },
+}
+```
+
+Restart NeoVim.
