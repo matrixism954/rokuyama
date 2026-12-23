@@ -4,6 +4,9 @@
 ![Neovim](https://img.shields.io/badge/Neovim-0.9%2B-57A143?logo=neovim&logoColor=white)
 ![License](https://img.shields.io/github/license/matrixism954/rokuyama)
 
+## Description
+Rokuyama is a dark NeoVim theme 
+
 ## Installation
 
 ### Manually:
@@ -13,13 +16,13 @@ git clone https://github.com/matrixism954/rokuyama
 cd rokuyama
 ```
 
-Copy the colors/ directory into ~/.config/nvim/
+Copy the `colors/` directory into `~/.config/nvim/`:
 ```bash
 cp -r colors/ ~/.config/nvim/
 ```
 
-If you haven't created the ~/.config/nvim directory:
-```bash
+If you haven't created the `~/.config/nvim` directory:
+```bash/
 mkdir -p ~/.config/nvim
 ```
 
